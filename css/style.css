@@ -1554,7 +1554,7 @@ button {
   }
 }
 
-/* ======= 4 Types Of Repair ======== */
+/* ======= MOBILE 4 Types Of Repair ======== */
 
 @media (max-width: 767px) {
   .main-repair-all-blocks {
@@ -1755,17 +1755,76 @@ button {
   }
 }
 
+/* ========== FIX FOR 768px - 1176px ========== */
 @media (min-width: 768px) and (max-width: 1176px) {
+  /* 1. Вертикальное расположение как в мобильной версии */
+  .main-repair-all-blocks {
+    flex-direction: column !important;
+    height: auto !important;
+    gap: 170px !important;
+  }
+
   .block-redecorating,
   .block-overhaul,
   .block-designer-repair {
-    flex: 1 1 300px !important;
-    max-width: calc(33.333% - 18px) !important; /* 3 колонки с отступами */
-    height: 450px !important;
+    position: relative !important;
+    width: 392px !important;
+    max-width: 392px !important;
+    height: 421px !important;
+    padding: 0 31px !important;
+    background-size: cover !important;
+    background-position: center !important;
+    margin: 0 auto !important;
+  }
+
+  .main-repair-content {
+    position: absolute !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    bottom: -90px !important;
+    width: 80% !important;
+    max-width: 400px !important;
+    height: 286px !important;
+    background: #ffffff !important;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.03) !important;
+    margin: 0 !important;
+    padding: 25px 20px 25px 34px !important;
+    color: #959595 !important;
+    box-sizing: border-box !important;
+  }
+
+  .main-repair__h4 {
+    padding-top: 0 !important;
+    margin-top: 0 !important;
+    margin-bottom: 13px !important;
+    font-size: 18px !important;
+  }
+
+  .main-repair-content ul {
+    padding-left: 0 !important;
+    margin-top: 0 !important;
+    height: 178px !important;
+  }
+
+  .main-repair__li {
+    font-size: 13px !important;
+    line-height: 27px !important;
+    list-style: none !important;
+  }
+
+  .main-repair__price {
+    position: absolute !important;
+    bottom: -20px !important;
+    left: 0 !important;
+    margin-top: 0 !important;
+    height: 40px !important;
+    padding: 0 24px !important;
+    white-space: nowrap !important;
+    z-index: 20 !important;
   }
 }
 
-/* ФИКС ДЛЯ ONLINE CONTROL ФОРМЫ */
+/* ==== ONLINE CONTROL ФОРМА ==== */
 @media (min-width: 768px) and (max-width: 1176px) {
   .section_input {
     width: 100% !important;
@@ -1800,5 +1859,14 @@ button {
   .one-checkbox {
     grid-column: span 3 !important;
     justify-content: center !important;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1176px) {
+  .last .button {
+    margin-left: auto !important;
+    margin-right: auto !important;
+    display: block !important;
+    width: fit-content !important;
   }
 }
